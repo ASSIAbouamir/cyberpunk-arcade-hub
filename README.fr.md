@@ -68,3 +68,7 @@ python main.py
 - **Système de particules** et traînées cinétiques fluides.
 - **Screen Shake (Secousses d'écran)** sur les impacts forts de balle.
 - **Redimensionnement dynamique** de la fenêtre qui recalcule et adapte la zone de jeu en temps réel.
+
+## Licence
+
+[MIT](LICENSE)

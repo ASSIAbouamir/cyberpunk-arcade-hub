@@ -48,3 +48,7 @@ In every game, `P` pauses, `Esc` returns to the menu, and `C` restarts from the 
 pip install pytest
 pytest
 ```
+
+## License
+
+[MIT](LICENSE)
