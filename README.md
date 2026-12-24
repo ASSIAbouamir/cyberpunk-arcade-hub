@@ -1,79 +1,54 @@
-# Retro Arcade Hub (Snake, Pong & Breakout)
+# Retro Arcade Hub
 
-Un hub de jeux rétro développé en Python avec la bibliothèque **Pygame**. 
-Ce projet intègre trois jeux classiques revisités avec une esthétique cyberpunk néon moderne, des effets de vibration d'écran, des traînées de balles, des cascades de particules et un système de redimensionnement dynamique.
+[Version française](README.fr.md)
 
----
+Snake, Pong and Breakout in one neon-styled launcher, written in Python with Pygame.
 
-## 🎮 Jeux inclus
+![Menu, Snake, Pong and Breakout](docs/screenshots.png)
 
-1. **Snake Stylé** : Guidez le serpent, mangez les pommes lumineuses, et survivez aux accélérations. Comporte des effets de particules et des affichages de score flottants.
-2. **Pong Néon** : Affrontez une IA réactive dans un face-à-face néon ultra-fluide à 60 FPS avec traînée de balle et vibrations lors des chocs. (Premier à 5 points).
-3. **Breakout Cyber (Casse-briques)** : Détruisez des grilles de briques colorées avec physique de rebond angulaire et explosions de blocs en particules.
+## Games
 
----
+- **Snake**: eat the apples and avoid the walls. The game speeds up every 50 points.
+- **Pong**: play against a computer opponent. First to 5 points wins.
+- **Breakout**: clear the bricks with 3 lives. The bounce angle depends on where the ball hits the paddle, and each level starts faster.
 
-## ⚙️ Prérequis
+All three share particle effects, and the window can be resized. The interface is in French.
 
-- Python 3.6 ou supérieur (Prend en charge Python 3.14)
-- **Pygame** ou **Pygame-CE** (Community Edition)
+## Run it
 
----
+You need Python 3.10 or later.
 
-## 🚀 Installation & Lancement
+```bash
+git clone https://github.com/ASSIAbouamir/cyberpunk-arcade-hub.git
+cd cyberpunk-arcade-hub
+pip install -r requirements.txt
+python main.py
+```
 
-1. Accédez au dossier du projet :
-   ```bash
-   cd snake-game-main
-   ```
+## Controls
 
-2. Installez la bibliothèque requise :
-   - Pour Python 3.14+ (Recommandé) :
-     ```bash
-     pip install pygame-ce
-     ```
-   - Pour les versions antérieures de Python :
-     ```bash
-     pip install pygame
-     ```
+| | Move | Launch the ball |
+|---|---|---|
+| Snake | Arrow keys, WASD or ZQSD | |
+| Pong | Mouse, or up/down arrows | |
+| Breakout | Mouse, or left/right arrows | Click or space |
 
-3. Lancez le Hub d'arcade :
-   ```bash
-   python main.py
-   ```
+In every game, `P` pauses, `Esc` returns to the menu, and `C` restarts from the end screen.
 
----
+## Code
 
-## 🕹️ Commandes de Jeu
+| File | Role |
+|---|---|
+| `main.py` | Window, menu and game selection |
+| `snake_game.py`, `pong_game.py`, `breakout_game.py` | One class per game |
+| `shared.py` | Colors, glowing text and buttons |
+| `tests/` | Runs each game without a display and checks that it returns to the menu |
 
-### Menu Principal
-- **Souris** : Survolez les cartes de jeu pour activer l'effet de lueur et cliquez pour lancer un jeu.
-- **ESC / Q** : Quitter le Hub.
+```bash
+pip install pytest
+pytest
+```
 
-### Snake Stylé
-- **Flèches directionnelles** ou **WASD/ZQSD** : Déplacer le serpent.
-- **P** : Mettre en pause.
-- **ESC** : Retourner au menu principal.
-- **C** (Écran de fin) : Rejouer.
+## License
 
-### Pong Néon
-- **Souris** (Déplacement vertical) ou **Flèches UP/DOWN / Touches W-S/Z-S** : Déplacer votre raquette.
-- **P** : Mettre en pause.
-- **ESC** : Retourner au menu principal.
-- **C** (Écran de fin) : Rejouer.
-
-### Breakout Cyber (Casse-briques)
-- **Souris** (Déplacement horizontal) ou **Flèches LEFT/RIGHT / Touches A-D** : Déplacer la raquette.
-- **Clic Gauche** ou **ESPACE** : Lancer la balle (au début de la manche).
-- **P** : Mettre en pause.
-- **ESC** : Retourner au menu principal.
-- **C** (Écran de fin) : Rejouer.
-
----
-
-## 🎨 Caractéristiques visuelles
-- **Thème néon** cohérent pour une immersion rétro.
-- **Glow Borders** interactifs sur le menu principal.
-- **Système de particules** et traînées cinétiques fluides.
-- **Screen Shake (Secousses d'écran)** sur les impacts forts de balle.
-- **Redimensionnement dynamique** de la fenêtre qui recalcule et adapte la zone de jeu en temps réel.
+[MIT](LICENSE)
