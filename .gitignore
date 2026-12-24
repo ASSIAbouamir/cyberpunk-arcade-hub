@@ -9,3 +9,8 @@ Thumbs.db
 
 # Large media files
 *.mp4
+
+# Python environments and tests
+.venv/
+venv/
+.pytest_cache/
